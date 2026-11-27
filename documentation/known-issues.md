@@ -9,9 +9,9 @@ Registro inicial basado en el análisis, las pruebas automatizadas y la prueba m
 | ERR-003 | Alta | Inicio | La fecha visible es demostrativa y no corresponde al día actual. | Abierto | 3.14, 3.18 |
 | ERR-004 | Alta | Registro diario | Energía y concentración usan una escala de 1 a 10; el modelo definido requiere 1 a 5. | Abierto | 5.28, 5.29, 10.2, 10.3 |
 | ERR-005 | Crítica | Autenticación | Registro, inicio, recuperación y cierre de sesión son simulaciones locales, sin servidor ni JWT. | Abierto | FCM-01, FCM-02, FCM-03, FCM-17 |
-| ERR-006 | Crítica | IA | Las recomendaciones son demostrativas y no provienen de Gemini. | Abierto | FCM-07 |
+| ERR-006 | Alta | IA | El backend integra Gemini y respaldo por reglas, pero falta proporcionar una `GEMINI_API_KEY` real y conectar el cliente Flutter. | En curso | FCM-07 |
 | ERR-007 | Alta | Datos | Historiales, rachas, métricas, progreso y notificaciones contienen información ilustrativa. | Abierto | FCM-09, FCM-11, FCM-15, FCM-16 |
-| ERR-008 | Crítica | Arquitectura | Aún no existen backend Spring Boot, PostgreSQL, migraciones, OpenAPI ni HTTPS. | Abierto | 4, 5, 18 |
+| ERR-008 | Alta | Arquitectura | Backend, PostgreSQL, Flyway, OpenAPI, Docker y Kubernetes ya existen; queda configurar HTTPS con certificado en el entorno de despliegue. | En curso | 4, 5, 18 |
 | ERR-009 | Alta | Android | El manifiesto de release no declara todavía el permiso `INTERNET`. | Abierto | 3.23 |
 | ERR-010 | Alta | Distribución | La compilación release no tiene firma de producción ni AAB validado. | Abierto | 3.25, 3.26 |
 | ERR-011 | Media | Entorno | El equipo tiene Flutter 3.47.3 y Dart 3.13.3, mientras el repositorio documenta 3.47.9 y 3.13.7. | Abierto | 1.5, 25.11 |

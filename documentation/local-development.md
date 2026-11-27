@@ -7,13 +7,13 @@ Esta guía describe cómo preparar y ejecutar el proyecto desde la rama `develop
 | Componente | Estado |
 | --- | --- |
 | Aplicación Flutter | Disponible |
-| Backend Spring Boot | Pendiente de implementación |
-| PostgreSQL | Pendiente de implementación |
-| Gemini | Pendiente de integración |
-| Docker Compose | Pendiente de implementación |
-| Kubernetes | Pendiente de implementación |
+| Backend Spring Boot | Disponible y probado |
+| PostgreSQL | Disponible con migraciones Flyway |
+| Gemini | Integrado; requiere `GEMINI_API_KEY` para la llamada real |
+| Docker Compose | Disponible y validado |
+| Kubernetes | Manifiestos disponibles y validados con Kustomize |
 
-Actualmente puede ejecutarse y probarse la aplicación móvil. Esta guía se actualizará cuando los demás componentes estén disponibles.
+El cliente Flutter todavía funciona en modo local y su conexión completa con la API permanece pendiente.
 
 ## Requisitos
 
@@ -22,9 +22,9 @@ Actualmente puede ejecutarse y probarse la aplicación móvil. Esta guía se act
 - Flutter y Dart
 - Android Studio o Android SDK
 - Un emulador o dispositivo Android
-- Java 21 para el futuro backend
-- Docker Desktop para el futuro entorno completo
-- Una clave de Gemini para la futura integración de IA
+- Java 21 para el backend
+- Docker Desktop para el entorno completo
+- Una clave de Gemini para activar recomendaciones reales de IA
 
 Verifica Flutter:
 

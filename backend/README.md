@@ -30,6 +30,13 @@ Variables de entorno (nunca van en el código, RNF-08):
 | `CORS_ALLOWED_ORIGINS` | no | Orígenes del frontend, separados por coma |
 | `APP_ZONE` | no | Zona horaria de "hoy" (por defecto `America/Bogota`) |
 
+Herramientas de inspección:
+
+- Swagger UI: `http://localhost:8080/swagger-ui.html`
+- OpenAPI JSON: `http://localhost:8080/v3/api-docs`
+- Salud: `http://localhost:8080/actuator/health`
+- Sondas: `/actuator/health/liveness` y `/actuator/health/readiness`
+
 ## Arquitectura (capas por módulo)
 
 `Controller → Service (interfaz + Impl) → Repository → PostgreSQL`

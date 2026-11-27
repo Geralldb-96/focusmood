@@ -661,5 +661,8 @@ Campos de la respuesta:
 
 ## Notas
 
-- `/actuator/health` está marcado como público en la configuración de seguridad, pero el proyecto aún no incluye la dependencia `spring-boot-starter-actuator`, por lo que ese endpoint no responde hasta añadirla.
+- Salud general: `GET /actuator/health`.
+- Sondas Kubernetes: `GET /actuator/health/liveness` y `GET /actuator/health/readiness`.
+- Contrato OpenAPI: `GET /v3/api-docs`.
+- Interfaz Swagger: `GET /swagger-ui.html`.
 - Los ejemplos de respuesta son ilustrativos; los nombres de campo y los tipos coinciden con los DTO del código.
